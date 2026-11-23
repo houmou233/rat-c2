@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">手机管家</string>
+    <string name="acc_desc">用于自动清理后台应用、释放内存和加速手机运行，并自动拦截垃圾通知。开启后应用将模拟点击操作以完成一键清理加速。</string>
+</resources>
