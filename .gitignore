@@ -1,0 +1,19 @@
+# 运行期数据，不进版本库
+data/
+loot/
+apk/
+node_modules/
+
+# 客户端构建产物
+rat-client/
+!rat-client/app/src/
+!rat-client/*.gradle
+!rat-client/gradle.properties
+!rat-client/settings.gradle
+app-debug.apk
+*.apk
+
+# 杂项
+*.log
+.DS_Store
+.env
